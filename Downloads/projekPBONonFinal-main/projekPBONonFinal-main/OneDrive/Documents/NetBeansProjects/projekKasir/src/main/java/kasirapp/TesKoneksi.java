@@ -22,4 +22,12 @@ public class TesKoneksi {
             throw new SQLException("Driver not found: " + e.getMessage());
         }
     }
+    public static void main(String[] args) {
+        try {
+            Connection conn = getConnection();
+            JOptionPane.showMessageDialog(null, "Koneksi Berhasil!");
+        } catch (SQLException e) {
+            JOptionPane.showMessageDialog(null, "Koneksi Gagal: " + e.getMessage());
+        }
+    }
 }
